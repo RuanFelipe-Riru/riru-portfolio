@@ -759,6 +759,7 @@ footer{padding:28px max(5vw,16px);border-top:4px solid var(--line);text-align:ce
     <div class="links">
       <a class="btn" href="mailto:ruanfelipe0990@gmail.com">E-mail <span>▸</span></a>
       <div class="mail"><span>ruanfelipe0990@gmail.com</span><button type="button" id="copiaMail">Copiar</button></div>
+      <a class="btn alt" id="zap" href="#party" rel="noopener">WhatsApp <span>▸</span></a>
       <a class="btn alt" href="https://github.com/RuanFelipe-Riru">GitHub <span>▸</span></a>
       <a class="btn alt" href="https://www.linkedin.com/in/ruan-felipe-55b424206">LinkedIn <span>▸</span></a>
       <a class="btn alt" href="https://portfolio-ruanfelipe.vercel.app">Portfólio de carreira <span>▸</span></a>
@@ -943,6 +944,11 @@ document.addEventListener("keydown",e=>{if(e.key==="Escape"&&lb.classList.contai
 const alvo=e=>e.target.closest&&e.target.closest("img,canvas,.lb");
 document.addEventListener("contextmenu",e=>{if(alvo(e))e.preventDefault()});
 document.addEventListener("dragstart",e=>{if(alvo(e))e.preventDefault()});
+}</script>
+<script>{
+// o número fica montado aqui, sem aparecer escrito na página, pra afastar robôs de spam
+const z=["55","31","9977","04817"].join(""),msg=encodeURIComponent("Oi Riru! Vi seu portfólio e queria conversar.");
+document.getElementById("zap").href="https://wa.me/"+z+"?text="+msg;document.getElementById("zap").target="_blank";
 }</script>
 <script>{const b=document.getElementById("copiaMail");b.addEventListener("click",async()=>{try{await navigator.clipboard.writeText("ruanfelipe0990@gmail.com");b.textContent="Copiado! ✓"}catch(e){b.textContent="Selecione e copie"}setTimeout(()=>b.textContent="Copiar",2000)})}</script>
 </body>
