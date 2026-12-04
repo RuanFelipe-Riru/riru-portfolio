@@ -954,18 +954,18 @@ const m=["ruanfelipe0990","gmail.com"].join("@");document.getElementById("mail")
 }</script>
 <script>{
 // ícones das conquistas em pixel art: cada letra é uma cor, cada linha tem 16 pixels
-const COR={k:"#1a1220",w:"#ffffff",l:"#fff6d0",b:"#24305a",B:"#3f5394",y:"#f5c531",Y:"#b98512",r:"#e8483f",R:"#a8292a",g:"#dfe3ec",G:"#9aa3b5",c:"#5ce1e6",o:"#ff8a3d",h:"#3a2418",s:"#f1c49a",p:"#ff6fa8",v:"#8e6cf0",V:"#5a3fc0",m:"#cbbcff",n:"#2b3a67",e:"#7ee0a8"};
+const COR={k:"#1a1220",w:"#ffffff",l:"#fff6d0",b:"#24305a",B:"#3f5394",y:"#f5c531",Y:"#b98512",r:"#e8483f",R:"#a8292a",g:"#dfe3ec",G:"#9aa3b5",c:"#5ce1e6",o:"#ff8a3d",h:"#3a2418",s:"#f1c49a",p:"#ff6fa8",v:"#8e6cf0",V:"#5a3fc0",m:"#cbbcff",n:"#2b3a67",e:"#7ee0a8",H:"#5a3a26",t:"#d9a066",T:"#a8703a",b:"#7fb2f2",B:"#3c64c8",P:"#d9506e",q:"#ff9aa8"};
 const IC={
 capelo:["................","................","......kkkk......","....kkBlBBkk....","..kkBlBBBBBBkk..","kkBBBBBBBBBBBBkk","..kkBBBBBBBBkky.","....kkbbbbkk..y.","...kbbbbbbbbk.y.","...kbbbbbbbbk.Y.","...kbbbbbbbbkYYY","....kkkkkkkk..Y.","................","................","................","................"],
 foguete:[".......kk.......","......krrk......",".....krrrrk.....",".....kggggk.....","....kggccggk....","....kgcwccgk....","....kggccggk....","....kggggggk....","...kkggggggkk...","..krkggggggkrk..","..krrkGGGGkrrk..","..kkk.kRRk.kkk..","......kyyk......",".......oo.......",".....oyyo.......","......o..o......"],
-party:["................","................","......hhhh......","......hssh......",".hhhh.skks.hhhh.",".hssh.pppp.hssh.",".skks.pppp.skks.",".cccc.pppp.yyyy.",".cccc.pppp.yyyy.",".cccc.pppp.yyyy.",".cccc.pppp.yyyy.",".k..k.k..k.k..k.","................","................","................","................"],
+party:["....................",".......kkkkkk.......","......khHhhHhk......",".....khHhhHhhHk.....",".....kHhhHhhHhk.....",".kkkkchhHhhHhhckkkk.","kttTtchhhhhhhhchhhhk","kTtttcsksssskschhhhk","ksksscsqssssqscssksk","ksssskkssPPsskkssssk",".kkkkk.kkkkkk.kkkkk.","kbbbbbk.kssk.kpppppk","kbbbbkkkkkkkkkkppppk","kbBbkyyywyywyyykpPpk","kbBbkyyywyywyyykpPpk","kbBbkyyyyyyyyyykpPpk","kbBbkyyyyyyyyyykpPpk","kkkkkYYYYYYYYYYkkkkk","....kkkkkkkkkkkk....","...................."],
 gema:["..............w.",".............www","....kkkkkkkk..w.","...kmmwmmvvVk...","..kmmwmmmvvvVk..",".kkkkkkkkkkkkkk.",".kmmmvvvvvVVVVk.","..kmmvvvvvVVVk..","...kmvvvvVVVk...","....kmvvvVVk....",".....kmvVVk.....","......kvVk......",".......kk.......","w...............","................","................"],
 nuvem:["................","................","......kkkk......",".....kwwwwk.....","..kkkwwwwwwkk...",".kwwwwwwwwwwwk..","kwwwwwwwwwwwwwk.","kgggggggggggggk.",".kkkkkkkkkkkkk..",".......kk.......","...kkkkkkkkkk...","...knnnnnnnek...","...kkkkkkkkkk...","...knnnnnnnek...","...kkkkkkkkkk...","................"],
 cadeado:["................","................",".....kkkkkk.....","....kGGGGGGk....","...kGk....kGk...","...kGk....kGk...","...kGk....kGk...",".kkkkkkkkkkkkkk.",".kyyyyyyyyyyyYk.",".kyllyyyyyyyyYk.",".kyyyyykkyyyyYk.",".kyyyyykkyyyyYk.",".kyyyyyykyyyyYk.",".kYYYYYYYYYYYYk.",".kkkkkkkkkkkkkk.","................"]};
 document.querySelectorAll(".med[data-ic]").forEach(el=>{
   const m=IC[el.dataset.ic];if(!m)return;let r="";
   m.forEach((row,y)=>[...row].forEach((ch,x)=>{if(COR[ch])r+=`<rect x="${x}" y="${y}" width="1" height="1" fill="${COR[ch]}"/>`}));
-  el.innerHTML=`<svg viewBox="0 0 16 16" aria-hidden="true">${r}</svg>`;
+  el.innerHTML=`<svg viewBox="0 0 ${m[0].length} ${m.length}" aria-hidden="true">${r}</svg>`;
 });
 }</script>
 </body>
