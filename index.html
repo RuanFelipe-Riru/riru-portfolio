@@ -757,8 +757,7 @@ footer{padding:28px max(5vw,16px);border-top:4px solid var(--line);text-align:ce
   <div class="party">
     <p>Tô buscando estágio em TI e topo projetos onde eu possa aprender rápido e entregar coisa bonita e funcional. Se curtiu o que viu, manda um convite.</p>
     <div class="links">
-      <a class="btn" href="mailto:ruanfelipe0990@gmail.com">E-mail</a>
-      <div class="mail"><span>ruanfelipe0990@gmail.com</span><button type="button" id="copiaMail">Copiar</button></div>
+      <a class="btn" id="mail" href="#party">E-mail</a>
       <a class="btn alt" id="zap" href="#party" rel="noopener">WhatsApp</a>
       <a class="btn alt" href="https://github.com/RuanFelipe-Riru">GitHub</a>
       <a class="btn alt" href="https://www.linkedin.com/in/ruan-felipe-55b424206">LinkedIn</a>
@@ -949,7 +948,7 @@ document.addEventListener("dragstart",e=>{if(alvo(e))e.preventDefault()});
 // o número fica montado aqui, sem aparecer escrito na página, pra afastar robôs de spam
 const z=["55","31","9977","04817"].join(""),msg=encodeURIComponent("Oi Riru! Vi seu portfólio e queria conversar.");
 document.getElementById("zap").href="https://wa.me/"+z+"?text="+msg;document.getElementById("zap").target="_blank";
+const m=["ruanfelipe0990","gmail.com"].join("@");document.getElementById("mail").href="mailto:"+m+"?subject="+encodeURIComponent("Vi seu portfólio");
 }</script>
-<script>{const b=document.getElementById("copiaMail");b.addEventListener("click",async()=>{try{await navigator.clipboard.writeText("ruanfelipe0990@gmail.com");b.textContent="Copiado! ✓"}catch(e){b.textContent="Selecione e copie"}setTimeout(()=>b.textContent="Copiar",2000)})}</script>
 </body>
 </html>
