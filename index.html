@@ -43,6 +43,7 @@ a{color:var(--cy)}
 .btn:hover{filter:brightness(1.12)}.btn:active{transform:translate(2px,2px);box-shadow:0 -2px 0 var(--sak2) inset,2px 2px 0 var(--deep)}
 .btn.alt{background:var(--panel2);color:var(--ink);box-shadow:0 -4px 0 var(--deep) inset,4px 4px 0 var(--deep)}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+img,canvas{-webkit-user-drag:none;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none}
 </style>
 </head>
 <body>
@@ -932,6 +933,12 @@ const fechar=()=>{lb.classList.remove("on");if(volta)volta.focus()};
 document.getElementById("lbx").addEventListener("click",fechar);
 lb.addEventListener("click",e=>{if(e.target===lb)fechar()});
 document.addEventListener("keydown",e=>{if(e.key==="Escape"&&lb.classList.contains("on"))fechar()});
+}</script>
+<script>{
+// protege as imagens: sem menu de "salvar imagem", sem arrastar e sem segurar o dedo no celular
+const alvo=e=>e.target.closest&&e.target.closest("img,canvas,.lb");
+document.addEventListener("contextmenu",e=>{if(alvo(e))e.preventDefault()});
+document.addEventListener("dragstart",e=>{if(alvo(e))e.preventDefault()});
 }</script>
 </body>
 </html>
